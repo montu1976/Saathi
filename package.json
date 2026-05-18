@@ -1,0 +1,14 @@
+{
+  "name": "saathi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Saathi AI integration utilities.",
+  "scripts": {
+    "test": "node --test",
+    "start:whatsapp-example": "node examples/whatsapp-webhook-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
